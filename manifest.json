@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "items": [
     { "file": "lux-soap.jpg", "names": ["lux soap", "lux", "lux sabun", "लक्स", "लक्स साबुन"] },
     { "file": "lifebuoy-soap.jpg", "names": ["lifebuoy soap", "lifebuoy", "lifeboy", "लाइफबॉय", "लाइफबय"] },
@@ -59,6 +59,17 @@
     { "file": "tide.jpg", "names": ["tide powder", "tide", "टाइड"] },
     { "file": "ariel.jpg", "names": ["ariel", "एरियल"] },
     { "file": "ghadi.jpg", "names": ["ghadi", "घडी सर्फ", "घडी"] },
-    { "file": "vim-bar.jpg", "names": ["vim bar", "vim", "विम बार", "विम"] }
+    { "file": "vim-bar.jpg", "names": ["vim bar", "vim", "विम बार", "विम"] },
+    { "file": "red-label.jpg", "names": ["red label tea", "red label", "रेड लेबल चिया", "रेड लेबल"] },
+    { "file": "taaza.jpg", "names": ["taaza tea", "taaza", "taza", "ताजा चिया"] },
+    { "file": "tokla-tea.jpg", "names": ["tokla tea", "tokla", "टोक्ला चिया", "टोक्ला"] },
+    { "file": "boost.jpg", "names": ["boost", "बूस्ट"] },
+    { "file": "bournvita.jpg", "names": ["bournvita", "बोर्नभिटा", "बोर्नविटा"] },
+    { "file": "aashirvaad-atta.jpg", "names": ["aashirvaad atta", "aashirvaad", "ashirvaad atta", "आशीर्वाद आटा", "आशीर्वाद"] },
+    { "file": "india-gate-rice.jpg", "names": ["india gate rice", "india gate", "basmati rice", "इन्डिया गेट", "बास्मती चामल"] },
+    { "file": "fortune-oil.jpg", "names": ["fortune oil", "fortune", "फर्चुन तेल", "फर्चुन"] },
+    { "file": "dhara-oil.jpg", "names": ["dhara oil", "dhara", "धारा तेल", "धारा"] },
+    { "file": "madhur-sugar.jpg", "names": ["madhur sugar", "madhur", "sugar", "मधुर चिनी", "चिनी"] },
+    { "file": "aayo-salt.jpg", "names": ["aayo salt", "aayo nun", "nunu salt", "आयो नून", "आयो", "नून"] }
   ]
 }
