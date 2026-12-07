@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "items": [
+    { "file": "lux-soap.jpg", "names": ["lux soap", "lux", "lux sabun", "लक्स", "लक्स साबुन"] },
+    { "file": "lifebuoy-soap.jpg", "names": ["lifebuoy soap", "lifebuoy", "lifeboy", "लाइफबॉय", "लाइफबय"] },
+    { "file": "wai-wai-noodles.jpg", "names": ["wai wai noodles", "wai wai", "waiwai", "वाईवाई", "वाई वाई"] },
+    { "file": "rumpum-noodles.jpg", "names": ["rumpum noodles", "rumpum", "rampam", "रमपम"] },
+    { "file": "choco-pie.jpg", "names": ["choco pie", "chocopie", "lotte choco pie", "चोकोपाई", "चोको पाई"] },
+    { "file": "horlicks.jpg", "names": ["horlicks", "हर्लिक्स"] },
+    { "file": "surf-excel.jpg", "names": ["surf excel", "surf excel matic", "surf", "सर्फ एक्सेल", "सर्फ एक्सेल"] },
+    { "file": "chupa-chups.jpg", "names": ["chupa chups", "chupachups", "चुपाचुप्स"] },
+    { "file": "wheel-detergent.jpg", "names": ["wheel detergent", "wheel", "wheel surf", "ह्वील सर्फ", "व्हील सर्फ"] },
+    { "file": "gillette-blades.jpg", "names": ["gillette blades", "gillette", "gillette 7 o clock", "जिलेट ब्लेड", "जिलेट"] }
+  ]
+}
