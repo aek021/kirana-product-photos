@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "items": [
     { "file": "lux-soap.jpg", "names": ["lux soap", "lux", "lux sabun", "लक्स", "लक्स साबुन"] },
     { "file": "lifebuoy-soap.jpg", "names": ["lifebuoy soap", "lifebuoy", "lifeboy", "लाइफबॉय", "लाइफबय"] },
@@ -30,6 +30,21 @@
     { "file": "rumpum-hot.jpg", "names": ["rumpum hot", "rampam hot", "रमपम हट"] },
     { "file": "preeti-noodles.jpg", "names": ["preeti noodles", "preeti", "प्रीती नुडल्स", "प्रीती"] },
     { "file": "dhoni-soap.jpg", "names": ["dhoni soap", "dhoni", "धोनी साबुन", "धोनी"] },
-    { "file": "lollipop.jpg", "names": ["lollipop", "alpenliebe pop", "लोलिपप"] }
+    { "file": "lollipop.jpg", "names": ["lollipop", "alpenliebe pop", "लोलिपप"] },
+    { "file": "maggi.jpg", "names": ["maggi noodles", "maggi", "म्यागी नुडल्स", "म्यागी"] },
+    { "file": "parle-g.jpg", "names": ["parle-g gold", "parle-g", "parle g", "पार्ले-जी", "पार्ले जी"] },
+    { "file": "tiger-krunch.jpg", "names": ["tiger krunch", "tiger", "britannia tiger", "टाइगर बिस्कुट", "टाइगर"] },
+    { "file": "oreo.jpg", "names": ["oreo", "ओरियो"] },
+    { "file": "kurkure.jpg", "names": ["kurkure", "कुरकुरे"] },
+    { "file": "lays.jpg", "names": ["lays chips", "lays", "lay's", "लेज चिप्स", "लेज"] },
+    { "file": "coca-cola.jpg", "names": ["coca-cola", "coca cola", "coke", "कोकाकोला", "कोक"] },
+    { "file": "sprite.jpg", "names": ["sprite", "स्प्राइट"] },
+    { "file": "fanta.jpg", "names": ["fanta", "फ्यान्टा", "फान्टा"] },
+    { "file": "dairy-milk-silk.jpg", "names": ["dairy milk silk", "dairy milk", "cadbury dairy milk", "डेरी मिल्क", "सिल्क"] },
+    { "file": "kitkat.jpg", "names": ["kitkat", "kit kat", "किटक्याट"] },
+    { "file": "munch.jpg", "names": ["munch", "मन्च"] },
+    { "file": "real-juice.jpg", "names": ["real juice", "dabur real", "real", "रियल जुस", "रियल"] },
+    { "file": "marie-gold.jpg", "names": ["marie gold", "marie", "मेरी गोल्ड", "मारी गोल्ड"] },
+    { "file": "rara-noodles.jpg", "names": ["rara noodles", "rara", "रारा नुडल्स", "रारा"] }
   ]
 }
