@@ -20,13 +20,15 @@ wins and stays on your phone only. The app never writes to this repo.
    (or point an existing block at your new file):
 
 ```json
-{ "file": "lux-soap.jpg", "names": ["lux soap", "lux", "लक्स", "लक्स साबुन"] }
+{ "file": "lux-soap.jpg", "names": ["lux soap", "lux", "लक्स", "लक्स साबुन"], "category": "Daily use" }
 ```
 
 3. In `names`, write every name a shopkeeper might type for this product:
    English, romanized Nepali, and Devanagari. The app matches the product
    name against these names.
-4. Commit the change. The app picks it up on the next library refresh.
+4. In `category`, write one of: Biscuits, Chocolates, Beverages, Tobacco,
+   Noodles, Stationery, Daily use, Others.
+5. Commit the change. The app picks it up on the next library refresh.
 
 ## Rules that keep the app working
 
