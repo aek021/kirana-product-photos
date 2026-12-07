@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "items": [
     { "file": "lux-soap.jpg", "names": ["lux soap", "lux", "lux sabun", "लक्स", "लक्स साबुन"] },
     { "file": "lifebuoy-soap.jpg", "names": ["lifebuoy soap", "lifebuoy", "lifeboy", "लाइफबॉय", "लाइफबय"] },
@@ -10,6 +10,26 @@
     { "file": "surf-excel.jpg", "names": ["surf excel", "surf excel matic", "surf", "सर्फ एक्सेल", "सर्फ एक्सेल"] },
     { "file": "chupa-chups.jpg", "names": ["chupa chups", "chupachups", "चुपाचुप्स"] },
     { "file": "wheel-detergent.jpg", "names": ["wheel detergent", "wheel", "wheel surf", "ह्वील सर्फ", "व्हील सर्फ"] },
-    { "file": "gillette-blades.jpg", "names": ["gillette blades", "gillette", "gillette 7 o clock", "जिलेट ब्लेड", "जिलेट"] }
+    { "file": "gillette-blades.jpg", "names": ["gillette blades", "gillette", "gillette 7 o clock", "जिलेट ब्लेड", "जिलेट"] },
+    { "file": "camphor.jpg", "names": ["camphor", "kapoor", "kapur", "कपूर"] },
+    { "file": "lighter.jpg", "names": ["lighter", "लाइटर"] },
+    { "file": "matchbox.jpg", "names": ["matchbox", "matches", "salai", "सलाई"] },
+    { "file": "agarbatti-gold.jpg", "names": ["gold agarbatti", "saman gold", "agarbatti gold", "गोल्ड अगरबत्ती"] },
+    { "file": "liril-soap.jpg", "names": ["liril soap", "liril", "लिरिल"] },
+    { "file": "frooti.jpg", "names": ["frooti", "fruity", "फ्रुटी"] },
+    { "file": "choclairs.jpg", "names": ["eclairs", "choclairs", "choclairs gold", "cadbury eclairs", "एक्लेयर्स"] },
+    { "file": "diaper.jpg", "names": ["diaper", "mamypoko", "pampers", "डाइपर"] },
+    { "file": "whisper-choice.jpg", "names": ["whisper choice", "whisper choice pads"] },
+    { "file": "whisper-pads.jpg", "names": ["whisper pads", "whisper pad", "whisper", "whisper ultra", "ह्विस्पर प्याड", "ह्विस्पर"] },
+    { "file": "soan-papdi.jpg", "names": ["soan papdi", "sonpapdi", "सोनपापडी"] },
+    { "file": "gems.jpg", "names": ["gems", "cadbury gems", "जेम्स चकलेट", "जेम्स"] },
+    { "file": "shampoo.jpg", "names": ["shampoo", "clinic plus", "clinic plus shampoo", "शाम्पू"] },
+    { "file": "rio-fruity.jpg", "names": ["rio fruity", "rio juice", "rio", "रियो फ्रुटी", "रियो"] },
+    { "file": "current-noodles.jpg", "names": ["current noodles", "current", "करेन्ट नुडल्स", "करेन्ट"] },
+    { "file": "2pm-noodles.jpg", "names": ["2pm noodles", "2pm", "2pm korean ramen"] },
+    { "file": "rumpum-hot.jpg", "names": ["rumpum hot", "rampam hot", "रमपम हट"] },
+    { "file": "preeti-noodles.jpg", "names": ["preeti noodles", "preeti", "प्रीती नुडल्स", "प्रीती"] },
+    { "file": "dhoni-soap.jpg", "names": ["dhoni soap", "dhoni", "धोनी साबुन", "धोनी"] },
+    { "file": "lollipop.jpg", "names": ["lollipop", "alpenliebe pop", "लोलिपप"] }
   ]
 }
