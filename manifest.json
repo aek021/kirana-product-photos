@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "items": [
     { "file": "lux-soap.jpg", "names": ["lux soap", "lux", "lux sabun", "लक्स", "लक्स साबुन"] },
     { "file": "lifebuoy-soap.jpg", "names": ["lifebuoy soap", "lifebuoy", "lifeboy", "लाइफबॉय", "लाइफबय"] },
@@ -70,6 +70,14 @@
     { "file": "fortune-oil.jpg", "names": ["fortune oil", "fortune", "फर्चुन तेल", "फर्चुन"] },
     { "file": "dhara-oil.jpg", "names": ["dhara oil", "dhara", "धारा तेल", "धारा"] },
     { "file": "madhur-sugar.jpg", "names": ["madhur sugar", "madhur", "sugar", "मधुर चिनी", "चिनी"] },
-    { "file": "aayo-salt.jpg", "names": ["aayo salt", "aayo nun", "nunu salt", "आयो नून", "आयो", "नून"] }
+    { "file": "aayo-salt.jpg", "names": ["aayo salt", "aayo nun", "nunu salt", "आयो नून", "आयो", "नून"] },
+    { "file": "good-day.jpg", "names": ["good day", "goodday", "गुड डे"] },
+    { "file": "bourbon.jpg", "names": ["bourbon", "बोर्बन", "बोरबोन"] },
+    { "file": "hide-seek.jpg", "names": ["hide and seek", "hide & seek", "hide seek", "हाइड एन्ड सिक"] },
+    { "file": "amul-ghee.jpg", "names": ["amul ghee", "amul", "ghee", "अमूल घिउ", "घिउ"] },
+    { "file": "amul-butter.jpg", "names": ["amul butter", "butter", "अमूल बटर", "बटर"] },
+    { "file": "toor-dal.jpg", "names": ["toor dal", "arhar dal", "raharko dal", "रहर दाल", "रहरको दाल"] },
+    { "file": "chana-dal.jpg", "names": ["chana dal", "चना दाल"] },
+    { "file": "moong-dal.jpg", "names": ["moong dal", "मुग दाल", "मूग दाल"] }
   ]
 }
